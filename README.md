@@ -56,8 +56,6 @@ Lua for FiveM and RedM roleplay servers, Unity when I have a free weekend, and w
 
 <img src="https://streak-stats.demolab.com?user=NotPelos&theme=tokyonight&hide_border=true" alt="Commit streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NotPelos&theme=tokyo-night&hide_border=true&area=true&custom_title=what%20the%20last%20month%20looked%20like" alt="Contribution activity" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NotPelos/NotPelos/output/github-snake-dark.svg" />
   <img src="https://raw.githubusercontent.com/NotPelos/NotPelos/output/github-snake.svg" alt="Snake eating my contribution graph" />
